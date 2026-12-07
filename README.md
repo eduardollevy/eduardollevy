@@ -33,7 +33,7 @@
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=js,html,css,py,azure&theme=dark" /><br>
-  <img src="https://skillicons.dev/icons?i=supabase,git,github,windows&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=git,github,windows&theme=dark" />
 </div>
 
 <hr/>
