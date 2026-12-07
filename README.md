@@ -6,7 +6,7 @@
     💼 Cuido de <strong>sistemas web</strong> na <strong>BNP Soluções em TI</strong>, em São Paulo
   </p>
   <p>
-    🎓 Me formo em <strong>Análise e Desenvolvimento de Sistemas</strong> pela Cruzeiro do Sul
+    🎓 Graduado em <strong>Análise e Desenvolvimento de Sistemas</strong> pela Cruzeiro do Sul
   </p>
 </div>
 
