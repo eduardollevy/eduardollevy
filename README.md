@@ -56,8 +56,6 @@
 
 <div align="center">
   <img width="390" src="https://streak-stats.demolab.com/?user=eduardollevy&locale=pt_BR&border_radius=10&background=101218&border=2B4FE0&stroke=2B4FE0&ring=6F8BFF&fire=E0312B&currStreakNum=F4F2EC&sideNums=F4F2EC&currStreakLabel=6F8BFF&sideLabels=B3B5C0&dates=B3B5C0" alt="Sequência de contribuições" />
-  <br/>
-  <img width="325" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eduardollevy&langs_count=6&layout=compact&locale=pt-br&border_radius=10&bg_color=101218&title_color=6F8BFF&text_color=F4F2EC&border_color=2B4FE0" alt="Linguagens mais usadas" />
 </div>
 
 <hr/>
