@@ -1,18 +1,9 @@
-<h2 align="center">Olá, eu sou o <a href="https://www.linkedin.com/in/eduardolevysp/" target="_blank" rel="noopener noreferrer">Eduardo Levy</a> <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" height="30" /></h2>
+<h2 align="center">Olá, eu sou o <a href="https://eduardollevy.github.io/" target="_blank" rel="noopener noreferrer">Eduardo Levy</a> <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" height="30" /></h2>
 
 <div align="center">
-  <h2>Analista de Sistemas Jr</h2>
-  <p>
-    💼 Cuido de <strong>sistemas web</strong> na <strong>BNP Soluções em TI</strong>, em São Paulo
-  </p>
-  <p>
-    🎓 Graduado em <strong>Análise e Desenvolvimento de Sistemas</strong> pela Cruzeiro do Sul
-  </p>
-</div>
-
-<div align="center">
-  <p>🔎 Investigo cada problema até achar a causa: <strong>regras de negócio, APIs, SQL Server e Azure</strong></p>
-  <p>📱 Nas horas livres crio meus próprios apps. Veja todos <a href="https://eduardollevy.github.io/">no meu portfólio</a></p>
+  <h3>Analista de Sistemas Jr na BNP Soluções em TI</h3>
+  <p>Graduado em <strong>Análise e Desenvolvimento de Sistemas</strong>. Investigo cada problema em sistemas web até achar a causa.</p>
+  <p>Nas horas livres crio meus próprios apps. Veja todos <a href="https://eduardollevy.github.io/">no meu portfólio</a>.</p>
 </div>
 
 <div align="center">
@@ -27,39 +18,8 @@
   </a>
 </div>
 
-<hr/>
-
-<h2 align="center">⚒️ Ferramentas que uso ⚒️</h2>
+<br/>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=js,html,css,py,azure&theme=dark" /><br>
-  <img src="https://skillicons.dev/icons?i=git,github,windows&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=js,html,css,py,azure,git,github,windows&theme=dark" />
 </div>
-
-<hr/>
-
-<h2 align="center">🚀 Projetos em destaque 🚀</h2>
-
-<div align="center">
-
-| App | O que faz | Links |
-| :---: | :--- | :---: |
-| **FLUX** | Mostra o saldo dia a dia pelos próximos 12 meses | [Abrir](https://eduardollevy.github.io/flux/) · [Código](https://github.com/eduardollevy/flux) |
-| **Ctrl** | Calendário e gráficos com o resultado de cada dia | [Abrir](https://eduardollevy.github.io/ctrl/) · [Código](https://github.com/eduardollevy/ctrl) |
-| **Nosso Lar** | Enxoval da casa por cômodo e loja, em tempo real para duas pessoas | [Abrir](https://eduardollevy.github.io/nosso-lar/) · [Código](https://github.com/eduardollevy/nosso-lar) |
-
-</div>
-
-<hr/>
-
-<h2 align="center">⚡ Números ⚡</h2>
-
-<div align="center">
-  <img width="390" src="https://streak-stats.demolab.com/?user=eduardollevy&locale=pt_BR&border_radius=10&background=101218&border=2B4FE0&stroke=2B4FE0&ring=6F8BFF&fire=E0312B&currStreakNum=F4F2EC&sideNums=F4F2EC&currStreakLabel=6F8BFF&sideLabels=B3B5C0&dates=B3B5C0" alt="Sequência de contribuições" />
-</div>
-
-<hr/>
-
-<h3 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=25&color=2B4FE0&center=true&vCenter=true&width=520&height=70&duration=4000&lines=Obrigado+pela+visita!+%E2%9C%8C%EF%B8%8F;Me+chama+no+LinkedIn!;Vai%2C+Corinthians!+%F0%9F%96%A4%F0%9F%A4%8D" />
-</h3>
