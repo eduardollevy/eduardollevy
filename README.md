@@ -26,7 +26,6 @@
   <img src="https://skillicons.dev/icons?i=css&theme=dark" width="56" alt="CSS" title="CSS" />
   <img src="https://skillicons.dev/icons?i=py&theme=dark" width="56" alt="Python" title="Python" />
   <img src="https://skillicons.dev/icons?i=azure&theme=dark" width="56" alt="Azure" title="Azure" />
-  <img src="https://skillicons.dev/icons?i=git&theme=dark" width="56" alt="Git" title="Git" />
   <img src="https://skillicons.dev/icons?i=github&theme=dark" width="56" alt="GitHub" title="GitHub" />
   <img src="https://skillicons.dev/icons?i=windows&theme=dark" width="56" alt="Windows Server" title="Windows Server" />
 </div>
